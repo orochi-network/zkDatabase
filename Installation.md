@@ -59,7 +59,7 @@ MONGODB_URL="mongodb://admin:password@mongo:27017/?directConnection=true"
 
 ## 6. Configure Services
 
-### Proof-Service Setup
+### Mina-Service Setup
 
 To start `mina-service`, you need to run `broker-service` first. Then, set the `BROKER_URL` in the `.env` file of `mina-service` to:
 
