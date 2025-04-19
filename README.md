@@ -24,7 +24,7 @@ Although scalability remains a challenge within Web3 technologies, zkDatabase Aa
 
 The vision of Web3 promises a decentralized and secure infrastructure, which holds immense potential. However, the current state of Web3 infrastructure is often complex and incomplete, making it daunting and impractical for many developers and users to adopt and implement effectively.
 
-### The limitation of client side proving
+### Limitations of Client-Side Proving
 
 Client-side proving is undoubtedly a future milestone for zkApp development; however, it currently faces substantial limitations in practical implementation, such as issues with hardware acceleration, parallelization capabilities, and memory requirements.
 
@@ -51,7 +51,7 @@ Manual data management can be time-consuming and error-prone, making it difficul
 ## Solution
 
 <p align="center">
-    <img src="./assets/zkdatabase-ass-architecture.jpg" alt="Zero-Knowledge Database architecture">
+    <img src="./assets/zkdatabase-ass-architecture.jpg" alt="Zero-Knowledge Database architecture"> 
 </p>
 
 ### zkDatabase in serverless fashion
@@ -155,7 +155,7 @@ Increase the package version in the packages folder, then make a pull request to
 
 ## Contribute
 
-This section will be updated soon but all contributions are welcomed, feeling free to create a [pull request](https://github.com/orochi-network/zkDatabase/pulls).
+This section will be updated soon but all contributions are welcomed, feel free to create a [pull request](https://github.com/orochi-network/zkDatabase/pulls).
 
 Please reach out to us on [zkDatabase @ Discord](https://discord.com/channels/1069494820386635796/1069500366145724476).
 
